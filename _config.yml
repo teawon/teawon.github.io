@@ -23,6 +23,7 @@ name: "teawon"
 description: "프론트엔드 개발자 teawon의 블로그입니다. 프론트엔드와 관련된 공부를 주로 진행하며 공부한 내용을 기록하고 소개합니다."
 url: "https://teawon.github.io"
 baseurl: # the subpath of your site, e.g. "/blog"
+image_base: "/assets/images/posts" # 글 이미지 기본 경로. 외부 저장소(S3 등)로 옮기면 이 값만 바꾼다
 repository: "teawon/blog-comments"
 teaser: "/assets/images/defaultTeaser.jpg" # path of fallback teaser image, e.g. "/assets/images/500x300.png"
 logo: "/assets/images/logo.png" ## path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
@@ -184,6 +185,7 @@ exclude:
   - README
   - tmp
   - /docs # ignore Minimal Mistakes /docs
+  - scripts
   - /test # ignore Minimal Mistakes /test
 keep_files:
   - .git

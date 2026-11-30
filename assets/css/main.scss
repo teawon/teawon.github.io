@@ -7,3 +7,8 @@ search: false
 
 @import "minimal-mistakes/skins/air"; // skin
 @import "minimal-mistakes"; // main partials
+
+/* 글 안에서 구간을 넓게 나눌 때 쓰는 여백. 문단 바로 아래 줄에 {: .gap} 을 붙인다 */
+.page__content .gap {
+  margin-top: 3.5em;
+}
