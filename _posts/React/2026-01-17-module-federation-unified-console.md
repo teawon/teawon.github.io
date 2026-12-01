@@ -8,7 +8,7 @@ toc_label: "목차"
 date: 2026-01-17
 last_modified_at: 2026-12-01
 header:
-  teaser: /assets/images/posts/module-federation/overview-version-switch.gif
+  teaser: /assets/images/posts/module-federation/overview-thumbnail.png
 ---
 ## 1. 개요
 
